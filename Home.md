@@ -1,1 +1,1 @@
-Welcome to the kingdomwebsites.github.io wiki! This is the official github of the Kingdoms of the Iolani class of 2023. We run personal kingdoms that ally, trade, and fight. This wiki is provided at the request of the Enlightened Faction by the Technos.
+### Welcome to the kingdomwebsites.github.io wiki! This is the official github of the Kingdoms of the Iolani class of 2023. We run personal kingdoms that ally, trade, and fight. This wiki is provided at the request of the Enlightened Faction run by the Leader Technos, Jack.
